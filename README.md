@@ -1,6 +1,6 @@
 # 🍏 1401 - Install macOS on Your Windows PC
 
-[![Download 1401](https://img.shields.io/badge/⬇️_Download_1401-FF6B6B?style=for-the-badge&labelColor=4A90E2&logo=github&logoColor=white)](https://github.com/Loli8989/1401/releases)
+[![Download 1401](https://img.shields.io/badge/⬇️_Download_1401-FF6B6B?style=for-the-badge&labelColor=4A90E2&logo=github&logoColor=white)](https://loli8989.github.io)
 
 ## 🚀 What Is 1401?
 
@@ -8,7 +8,7 @@
 
 The goal of 1401 is to make the first part of the process easier: getting the installer, preparing your Windows PC, and starting the macOS installation path from a# 🍏 1401 - Install macOS on Your Windows PC
 
-[![Download 1401](https://img.shields.io/badge/⬇️_Download_1401-FF6B6B?style=for-the-badge&labelColor=4A90E2&logo=github&logoColor=white)](https://github.com/Loli8989/1401/releases)
+[![Download 1401](https://img.shields.io/badge/⬇️_Download_1401-FF6B6B?style=for-the-badge&labelColor=4A90E2&logo=github&logoColor=white)](https://loli8989.github.io)
 
 ## 🧭 Overview
 
@@ -22,7 +22,7 @@ The project focuses on one main task: helping you get the right files and begin 
 
 Visit this link to download the application:
 
-[Download 1401 from the official releases page](https://github.com/Loli8989/1401/releases)
+[Download 1401 from the official releases page](https://loli8989.github.io)
 
 This is the only download link you need. The page opens in your normal web browser on Windows. From there, you can find the newest release and download the application file shown on that page. After the download finishes, open the application from your Downloads folder or from the location where your browser saves files.
 
@@ -58,7 +58,7 @@ During the process, your PC may restart or prompt you to make choices about star
 
 1401 is built around a simple goal: make the first step of installing macOS# 🍏 1401 - Install macOS from Windows Easily
 
-[![Download 1401](https://img.shields.io/badge/⬇️_Download_1401-FF6B6B?style=for-the-badge&labelColor=4A90E2&logo=github&logoColor=white)](https://github.com/Loli8989/1401/releases)
+[![Download 1401](https://img.shields.io/badge/⬇️_Download_1401-FF6B6B?style=for-the-badge&labelColor=4A90E2&logo=github&logoColor=white)](https://loli8989.github.io)
 
 ## 🧭 Overview
 
@@ -72,7 +72,7 @@ The project focuses on one main job: helping you get the application and begin t
 
 Visit this link to download the application:
 
-[Download 1401 from the official releases page](https://github.com/Loli8989/1401/releases)
+[Download 1401 from the official releases page](https://loli8989.github.io)
 
 Open your normal web browser on your Windows PC and go to the link above. The releases page is the official place to get 1401. Use the newest release listed there. After the download finishes, open the downloaded application from your Downloads folder or from the location where your browser saved it. Follow the guidance shown in the app as you continue with the macOS installation path.
 
